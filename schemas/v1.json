@@ -1,0 +1,10 @@
+{
+  "required": ["event_id", "device_id", "ts", "temp"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "device_id": {"type": "string"},
+    "ts": {"type": "string"},
+    "temp": {"type": ["number", "string"]},
+    "humidity": {"type": ["number", "string", "null"]}
+  }
+}

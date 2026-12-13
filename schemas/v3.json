@@ -1,0 +1,11 @@
+{
+  "required": ["event_id", "device_id", "ts", "temperature_f"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "device_id": {"type": "string"},
+    "ts": {"type": "string"},
+    "temperature_f": {"type": ["number", "string"]},
+    "humidity": {"type": ["number", "string", "null"]},
+    "battery": {"type": ["number", "string", "null"]}
+  }
+}
